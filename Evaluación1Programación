@@ -1,0 +1,42 @@
+# Proyecto: Registro, Venta de Vehículos en raptor y precio final con impuestos en Pseint
+#Integrantes del proyecto: Katherine Carrasco
+
+##  Descripción
+En este proyecto simularemmos el proceso de **registro y venta de vehículos Jaguar**.  
+Fue desarrollado utilizando **Raptor** y **PSeInt** para aplicar estructuras secuenciales básicas.
+
+## Programas utilizados
+- **Raptor**: para crear el diagrama de flujo del registro y la venta del vehículo.  
+- **PSeInt**: para calcular el **precio final del vehículo**, aplicando un impuesto del 19%.
+
+##  Funcionamiento
+
+###  Registro del vehículo (en Raptor)
+El programa solicita los siguientes datos:
+- Código del vehículo  
+- Modelo  
+- Color   
+- Stock disponible  
+- Precio del vehiculo
+- Confirmación del registro
+
+Luego muestra la información del vehículo registrado y que el registro fue exitoso.
+
+###  Proceso de venta (en Raptor)
+- Se ingresa la **cantidad de autos vendidos**.  
+- El sistema **resta** esa cantidad del **stock disponible**.  
+- Muestra el **stock actualizado** después de la venta.
+
+### Cálculo del precio final (en PSeInt)
+El algoritmo pide:
+- El **precio base del vehículo**.  
+Luego calcula:
+- **precio base* impuesto (19%)**  
+- **Precio final = Precio base + Impuesto**
+
+Finalmente, muestra el **precio final de venta**.
+
+## Autora
+**Katherine Carrasco Paillalef**  
+Estudiante de Ciberseguridad  
+2025
